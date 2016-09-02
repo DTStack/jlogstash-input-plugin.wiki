@@ -44,7 +44,7 @@
   maxLineLength:一次接收最大的数据包大小 默认1M
 
 #Stdin:
-
+  标准输入
 
 
 

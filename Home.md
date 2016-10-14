@@ -47,4 +47,15 @@
   标准输入
 
 
-
+#File:
+ 文件输入
+ path:必填项,文件输入路径(可以是文件,文件夹),参数类型为列表
+ exclude:排除文件路径(可以是文件,文件夹),参数类型为列表
+ encoding:读取文件的编码格式,默认是UTF-8
+ maxOpenFiles:最大配置读取文件数量,默认为0(表示无上限)
+ startPosition: 文件开始读取位置,["beginning", "end"],默认为end
+ sinceDbPath:文件读取位置信息存储位置,默认"./sincedb.yaml"
+ sinceDbWriteInterval:文件读取位置信息刷新到存储点的时间间隔,默认是15s
+ delimiter:行分割符号,默认是'\n'
+ 
+ 

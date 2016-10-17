@@ -64,5 +64,7 @@
  sinceDbWriteInterval:文件读取位置信息刷新到存储点的时间间隔,默认是15s
 
  delimiter:行分割符号,默认是'\n'
+
+ readFileThreadNum:文件读取的线程数,默认是:cpu处理器数+1
  
  

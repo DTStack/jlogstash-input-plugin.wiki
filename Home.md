@@ -48,7 +48,6 @@
 
 
 #File:
- 文件输入
  path:文件输入路径(可以是文件,文件夹),参数类型为列表
 
  pathcodecMap: 文件路径,参数是Map类型(key:文件路径,value:该文件类型对应的codec)

@@ -4,6 +4,8 @@
    prot: 端口必填没有默认值
 
    host: ip地址，默认 0.0.0.0
+   
+   addFields: 需要添加的属性，map 结构
 
 #Kafka:
    encoding:编码 默认 utf8
@@ -13,6 +15,9 @@
    topic:必填，map结构，需要说明分区数（{dt_all_test_log: 6}）
 
    consumerSettings:必填 consumer 连接kafka的属性配置，map结构 {group.id: jlogstashvvvvv,zookeeper.connect: 127.0.0.1:2181,auto.commit.interval.ms:"1000",auto.offset.reset: smallest}
+
+   addFields: 需要添加的属性，map 结构
+
 
 #Netty:
   codec:默认plain
@@ -29,6 +34,8 @@
 
   delimiter:数据的分隔符 默认是根据系统的换行分隔符
 
+  addFields: 需要添加的属性，map 结构
+
 #Tcp:
   
   codec:默认plain
@@ -43,11 +50,16 @@
 
   maxLineLength:一次接收最大的数据包大小 默认1M
 
+  addFields: 需要添加的属性，map 结构
+
 #Stdin:
   标准输入
+  addFields: 需要添加的属性，map 结构
 
 
 #File:
+ addFields: 需要添加的属性，map 结构
+
  path:文件输入路径(可以是文件,文件夹),参数类型为列表
 
  pathcodecMap: 文件路径,参数是Map类型(key:文件路径,value:该文件类型对应的codec)
